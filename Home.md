@@ -5,7 +5,7 @@ We are designing an image slicer integral field unit (IFU) to go on the IMACS wi
 This page will soon contain specifications, meeting notes, design photos, and software (eventually). 
 
 **Specifications:**
-Field of view: 50.4" x 53.5" 
+Field of view: 50.4" x 53.5" \\
 Spatial slices: 0.6" width x 53.5" length
 Number of slices: 21 x 4
 Number of image slicers: 4
