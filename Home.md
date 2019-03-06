@@ -5,14 +5,14 @@ We are designing an image slicer integral field unit (IFU) to go on the IMACS wi
 This page will soon contain specifications, meeting notes, design photos, and software (eventually). 
 
 **Specifications:**
-Field of view: 50.4" x 53.5" \\
-Spatial slices: 0.6" width x 53.5" length
-Number of slices: 21 x 4
-Number of image slicers: 4
-Number of slicers per image slicer: 21
+* Field of view: 50.4" x 53.5" 
+* Spatial slices: 0.6" width x 53.5" length
+* Number of slices: 21 x 4
+* Number of image slicers: 4
+* Number of slicers per image slicer: 21
 
 _Using the IMACS f/2.5 camera:_
-Spectral resolution: 2000
-Wavelength ranges: 3810-5650 Ang, 5330-8070 Ang, 6720-9280 Ang
+* Spectral resolution: 2000
+* Wavelength ranges: 3900-5650 Ang, 5330-8070 Ang, 6720-9000 Ang
 
 
