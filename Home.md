@@ -9,7 +9,7 @@ This page will soon contain specifications, meeting notes, design photos, and so
 * Spatial slices: 0.6" width x 53.5" length
 * Number of slices: 21 x 4
 * Number of image slicers: 4
-* Number of slicers per image slicer: 21
+* Number of slices per image slicer: 21
 
 _Using the IMACS f/2.5 camera:_
 * Spectral resolution: 2000
