@@ -1,3 +1,11 @@
+## Meeting 2019-03-18
+
+* Leon is designing mounts for the fanned second achromats, two fold mirrors, and field lenses of the outer pseudoslit center configurations. See images if I can figure out how to upload.
+* Slit positions on the focal plane from Rosalie
+* Budget sent was pretty specific, but as long as they are all equipment it isn't too specific.
+
+
+
 ## Meeting 2019-03-04
 
 * Complete design Run1532 has been given to Leon, our mechanical engineer.  
